@@ -98,6 +98,8 @@ AVGASA     QLR2-AN-        8-       10
 AVGASB     QLR2-AN-        8-       10
 AVION2     OLR2-RN-       49-       15
 BA-L1      NOR2-MN-       57-       12
+BA-L16     NOR2-MN-    66462-    83718
+BA-L16LS   SUR2-MN-    66462-        0
 BA-L1LS    SUR2-MN-       57-        0
 BA-L1SP    NOR2-MN-       57-       12
 BA-L1SPLS  SUR2-MN-       57-        0
@@ -105,6 +107,8 @@ BA-L21     NOR2-MN-    34134-    36455
 BA-L21LS   SUR2-MN-    34134-        0
 BA-L49     NOR2-MN-    23769-    31843
 BA-L49LS   SUR2-MN-    23769-        0
+BA-L52     NOR2-MN-   192627-   347173
+BA-L52LS   SUR2-MN-   192627-        0
 BA-L73     NOR2-MN-    33753-    46122
 BA-L73LS   SUR2-MN-    33753-        0
 BARD       SUR2-AN-        3-        0
@@ -882,6 +886,7 @@ LOGROS     OBR2-AN-        2-        0
 LOOTSMA    OQR2-AN-        3-        2
 LOTSCHD    QLR2-AN-       12-        7
 LRA9A      OUR2-AN-      123-        0
+LRCOVTYPE  OUR2-AN-       54-        0
 LRIJCNN1   OUR2-AN-       22-        0
 LRW1A      OUR2-AN-      300-        0
 LRW8A      OUR2-AN-      300-        0
@@ -1006,6 +1011,10 @@ MISRA1CLS  SUR2-MN-        2-        0
 MISRA1D    NOR2-MN-        2-       14
 MISRA1DLS  SUR2-MN-        2-        0
 MISTAKE    QQR2-AY-        9-       13
+MNISTS0    NOR2-MN-      494-     6000
+MNISTS0LS  SUR2-MN-      494-        0
+MNISTS5    NOR2-MN-      494-     6000
+MNISTS5LS  SUR2-MN-      494-        0
 MODBEALE   SUR2-AN-        V-        0
 MODBEALENE NOR2-AN-        V-        V
 MODEL      LLR2-AN-     1557-       38
