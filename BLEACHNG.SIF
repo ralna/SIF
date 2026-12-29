@@ -3949,7 +3949,7 @@ C
     3 CONTINUE
       RETURN
     4 CONTINUE
-      DFDP( 1 ) = CO3IN / VOLGAS
+      DFDP( 1 ) = ( CO3IN - Y( 1 ) ) / VOLGAS
       DFDP( 2 ) = ZERO
       RETURN
     5 CONTINUE
